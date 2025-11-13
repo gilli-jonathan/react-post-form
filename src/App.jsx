@@ -22,7 +22,7 @@ function App() {
       .then(budini => {
         console.log(budini);
 
-        if (response.status === 201) { alert('complimenti il tuo articolo è stato pubblicato, e adesso tutti potranno sapere quanto sei inetto nella scrittura') }
+        if (budini.status === 201) { alert('complimenti il tuo articolo è stato pubblicato, e adesso tutti potranno sapere quanto sei inetto nella scrittura') }
 
         setFormData({
           author: '',
@@ -33,8 +33,8 @@ function App() {
       })
 
       .catch((broccoli) => {
-        console.log(broccoli.message)
-        alert('mi dispiace ma il server non funziona perché Jonathan non è stato capace a programmare le cose come si deve, quindi per te solo broccoli :)')
+
+        alert('Jonathan fai schifo e questo messaggio ne è la dimostrazione')
 
       })
 
