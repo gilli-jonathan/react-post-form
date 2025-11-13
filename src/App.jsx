@@ -9,7 +9,7 @@ function App() {
     author: '',
     title: '',
     body: '',
-    public: ''
+    public: false
   })
 
 
@@ -28,7 +28,7 @@ function App() {
           author: '',
           title: '',
           body: '',
-          public: ''
+          public: false
         })
       })
 
