@@ -1,13 +1,19 @@
 
+function App()
 
-function App() {
 
 
-  return (
-    <>
+return (
+  <>
+    <form action="" onSubmit={mettere la funzione che manda tutto} >
 
+
+    <button type="submit"></button>
+  </form >
+
+     
     </>
   )
-}
+
 
 export default App
