@@ -1,6 +1,13 @@
-
+import { useState } from "react"
 
 function App() {
+
+  const [formData, setFormData] = {
+    author: '',
+    title: '',
+    body: '',
+    public: ''
+  }
 
 
   return (
@@ -22,7 +29,7 @@ function App() {
         <br />
 
         <label> <h3>testo dell'articolo</h3>
-          <input type="text" />
+          <input id="texto" type="text" />
         </label>
         <br />
 
